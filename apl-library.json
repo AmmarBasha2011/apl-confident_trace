@@ -1,20 +1,20 @@
 {
-  "name": "confident_trace",
-  "package": "confident-trace",
-  "version": "1.0.0",
-  "title": "مكتبة confident_trace — مكتبة confident_trace للغة APL للغة APL",
-  "description": "مكتبة confident_trace للغة APL. كلمات عربية للغة APL تلف حزمة confident_trace.",
-  "entry": "confident_trace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "confident-trace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "confident_trace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-confident_trace"
+ "name": "confident_trace",
+ "package": "confident-trace",
+ "version": "1.0.0",
+ "title": "مكتبة confident_trace للغة APL",
+ "description": "مكتبة confident_trace للغة APL. كلمات عربية للغة APL تلف حزمة confident_trace.",
+ "entry": "confident_trace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "confident-trace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "confident_trace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-confident_trace"
 }
